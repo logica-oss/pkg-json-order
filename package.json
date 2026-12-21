@@ -49,7 +49,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "sort-package-json": "4.1.0",
     "tsdown": "0.23.10",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   },
   "engines": {
